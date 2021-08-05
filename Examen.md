@@ -18,7 +18,9 @@ focyl@focyl-VirtualBox:~/IFCD0210/MF0493_3-Intranet$
 
 ![Captura_Repositorio_inicio](https://user-images.githubusercontent.com/82203688/128342671-3c007c3c-4656-419e-900b-0e1be6b2721a.png)
 
+Creamos la máquina virtual con los parámetros iniciales requeridos.
 ![captura_maquina-Jose](https://user-images.githubusercontent.com/82203688/128343765-e3fc8e40-eb0f-440e-baa9-e5536f485455.jpg)
 
+Especificamos en cada apartado la cantidad de memoria RAM, la de gráficos, y la de almacenamiento.
 ![captura_maquina-Jose_final](https://user-images.githubusercontent.com/82203688/128344390-e85811ca-54ef-4d94-b36c-1c0a3713702d.jpg)
 
