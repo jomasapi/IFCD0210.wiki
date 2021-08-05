@@ -20,3 +20,5 @@ focyl@focyl-VirtualBox:~/IFCD0210/MF0493_3-Intranet$
 
 ![captura_maquina-Jose](https://user-images.githubusercontent.com/82203688/128343765-e3fc8e40-eb0f-440e-baa9-e5536f485455.jpg)
 
+![captura_maquina-Jose_final](https://user-images.githubusercontent.com/82203688/128344390-e85811ca-54ef-4d94-b36c-1c0a3713702d.jpg)
+
