@@ -69,3 +69,5 @@ services:
 volumes:
   focyl-mysql-data:
 
+Estado contenedores.
+![Captura_estado_containers](https://user-images.githubusercontent.com/82203688/128349495-53bc1045-4f6b-47bb-b9d0-90155df1e5a3.JPG)
