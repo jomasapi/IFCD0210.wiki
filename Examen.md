@@ -34,4 +34,7 @@ Digest: sha256:8b928a5117cf5c2238c7a09cd28c2e801ac98f91c3f8203a8938ae51f14700fd
 Status: Image is up to date for mysql:latest
 docker.io/library/mysql:latest
 
+Captura logs
+![Captura_logs_container](https://user-images.githubusercontent.com/82203688/128346936-3c0939d1-3723-4597-a5a9-f3e033a2a00e.JPG)
+
 
