@@ -37,4 +37,6 @@ docker.io/library/mysql:latest
 Captura logs
 ![Captura_logs_container](https://user-images.githubusercontent.com/82203688/128346936-3c0939d1-3723-4597-a5a9-f3e033a2a00e.JPG)
 
+Captura Estadísticas
+![Captura_estadisticas_container](https://user-images.githubusercontent.com/82203688/128347078-1539c932-449e-49f7-a024-75ca79d98daa.JPG)
 
