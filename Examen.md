@@ -24,3 +24,14 @@ Creamos la máquina virtual con los parámetros iniciales requeridos.
 Especificamos en cada apartado la cantidad de memoria RAM, la de gráficos, y la de almacenamiento.
 ![captura_maquina-Jose_final](https://user-images.githubusercontent.com/82203688/128344390-e85811ca-54ef-4d94-b36c-1c0a3713702d.jpg)
 
+Imagen subida de Docker Hubs
+                                                                                                                                                                                                                                             
+┌──(kali㉿kali)-[~]
+└─$ sudo docker pull mysql   
+Using default tag: latest
+latest: Pulling from library/mysql
+Digest: sha256:8b928a5117cf5c2238c7a09cd28c2e801ac98f91c3f8203a8938ae51f14700fd
+Status: Image is up to date for mysql:latest
+docker.io/library/mysql:latest
+
+
