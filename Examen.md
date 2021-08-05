@@ -18,3 +18,5 @@ focyl@focyl-VirtualBox:~/IFCD0210/MF0493_3-Intranet$
 
 ![Captura_Repositorio_inicio](https://user-images.githubusercontent.com/82203688/128342671-3c007c3c-4656-419e-900b-0e1be6b2721a.png)
 
+![captura_maquina-Jose](https://user-images.githubusercontent.com/82203688/128343765-e3fc8e40-eb0f-440e-baa9-e5536f485455.jpg)
+
