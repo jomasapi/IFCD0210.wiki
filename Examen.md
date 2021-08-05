@@ -40,3 +40,32 @@ Captura logs
 Captura Estadísticas
 ![Captura_estadisticas_container](https://user-images.githubusercontent.com/82203688/128347078-1539c932-449e-49f7-a024-75ca79d98daa.JPG)
 
+Código docker-compose.yml
+version: "3.7"
+
+services:
+  app:
+    image: node:12-alpine
+    command: sh -c "yarn install && yarn run dev"
+    ports:
+      - 4408:4408
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: root
+      MYSQL_PASSWORD: Jose
+      MYSQL_DB: focyl
+
+  mysql:
+    image: mysql:8.0
+    volumes:
+      - focyl-mysql-data:/var/lib/mysql
+    environment: 
+      MYSQL_ROOT_PASSWORD: Jose
+      MYSQL_DATABASE: focyl
+
+volumes:
+  focyl-mysql-data:
+
