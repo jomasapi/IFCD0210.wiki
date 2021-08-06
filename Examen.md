@@ -1,7 +1,7 @@
 ## Welcome to the IFCD0210 wiki Examen_Jose
 
 ## Clonado de repositorio en linux
-
+``` console
 focyl@focyl-VirtualBox:~$ sudo git clone https://github.com/jomasapi/IFCD0210.git
 Clonando en 'IFCD0210'...
 remote: Enumerating objects: 55, done.
@@ -15,7 +15,7 @@ LICENSE  MF0491_3_Cliente  MF0492_3_ExamenJose  MF0493_3-Intranet  README.md
 focyl@focyl-VirtualBox:~/IFCD0210$ docker rm MF0491_3_Cliente
 focyl@focyl-VirtualBox:~/IFCD0210$ cd MF0493_3-Intranet
 focyl@focyl-VirtualBox:~/IFCD0210/MF0493_3-Intranet$
-
+```
 ![Captura_Repositorio_inicio](https://user-images.githubusercontent.com/82203688/128342671-3c007c3c-4656-419e-900b-0e1be6b2721a.png)
 
 Creamos la máquina virtual con los parámetros iniciales requeridos.
@@ -40,7 +40,8 @@ Captura logs
 Captura Estadísticas
 ![Captura_estadisticas_container](https://user-images.githubusercontent.com/82203688/128347078-1539c932-449e-49f7-a024-75ca79d98daa.JPG)
 
-Código docker-compose.yml
+Código docker-compose.yml  
+``` console
 version: "3.7"
 
 services:
@@ -68,6 +69,6 @@ services:
 
 volumes:
   focyl-mysql-data:
-
+```
 Estado contenedores.
 ![Captura_estado_containers](https://user-images.githubusercontent.com/82203688/128349495-53bc1045-4f6b-47bb-b9d0-90155df1e5a3.JPG)
